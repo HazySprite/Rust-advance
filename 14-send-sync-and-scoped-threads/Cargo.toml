@@ -1,0 +1,6 @@
+[package]
+name = "send-sync-and-scoped-threads"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]

@@ -1,0 +1,38 @@
+[workspace]
+resolver = "3"
+members = [
+    "01-advanced-lifetimes",
+    "02-advanced-traits-and-gats",
+    "03-typestate-and-phantom-data",
+    "04-const-generics-and-const-eval",
+    "05-closures-and-fn-traits",
+    "06-advanced-iterators",
+    "07-zero-copy-and-cow",
+    "08-memory-layout-and-repr",
+    "09-interior-mutability-internals",
+    "10-unsafe-rust-and-raw-pointers",
+    "11-custom-smart-pointers-and-drop",
+    "12-custom-allocators-and-arenas",
+    "13-ffi-and-c-abi",
+    "14-send-sync-and-scoped-threads",
+    "15-atomics-and-memory-ordering",
+    "16-lock-free-data-structures",
+    "17-pin-and-unpin",
+    "18-async-internals-and-executor",
+    "19-advanced-declarative-macros",
+    "20-procedural-macros/macros",
+    "20-procedural-macros",
+    "21-advanced-error-architecture",
+    "22-trait-objects-and-type-erasure",
+    "23-performance-and-optimization",
+    "24-advanced-testing-and-verification",
+    "25-capstone-kv-server",
+]
+# แยก exercises ออกจากการรัน `cargo test --workspace` ที่ root
+# เพราะ exercises มี todo!() รอให้ผู้เรียนเติมเอง (รันด้วย `cd exercises && cargo test`)
+exclude = ["exercises"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"

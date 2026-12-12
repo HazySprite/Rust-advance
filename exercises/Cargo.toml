@@ -1,0 +1,10 @@
+[package]
+name = "rust-advance-exercises"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "exercises"
+path = "src/lib.rs"
+
+[dependencies]
